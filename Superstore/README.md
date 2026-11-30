@@ -1,8 +1,11 @@
-# Superstore Sales & Profit Analysis — Power BI Dashboard (PR 1)
+# 📊 Superstore Sales & Profit Analysis
+### Interactive Business Intelligence Dashboard | Power BI | Practical Report 1
 
-![Power BI](https://img.shields.io/badge/Tool-Power%20BI%20Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Dataset](https://img.shields.io/badge/Dataset-Sample%20Superstore-CC0000?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-4A4A4A?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/POWER%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/DATASET-Sample%20Superstore-CC0000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-Completed-238636?style=for-the-badge" />
+</p>
 
 ---
 ## 🎥 Video Walkthrough
@@ -11,80 +14,277 @@
 
 ---
 
-## 📋 Project Overview
-This project presents an interactive two-page business intelligence report built in **Microsoft Power BI Desktop** using the **Sample Superstore Sales Dataset** as part of **Practical Report 1 (PR 1)** at **Red & White Skill Education**.
+## 📌 Project at a Glance
 
-The objective of this dashboard is to transform raw retail transaction data into actionable insights by tracking core KPIs (**Sales, Profit, Quantity, and Average Discount**), comparing category and regional performance, and providing granular order-level records for deeper exploration.
-
----
-
-## 🔗 Dataset & Tools Used
-* **Tool:** Microsoft Power BI Desktop (Power Query Editor, Report View, Data Modeling)
-* **Dataset:** Sample Superstore Sales Dataset (~9,994 records)
-* **Dataset Source:** [Kaggle — Sample Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
-* **Color Palette:**
-  * Primary (Sales): `#CC0000` (Red)
-  * Secondary (Profit & Typography): `#4A4A4A` (Charcoal)
-  * Canvas Background: `#F5F5F5` (Light Gray)
+| Project Details | Description |
+|:---|:---|
+| **Project Name** | Superstore Sales & Profit Analysis |
+| **Project Type** | Business Intelligence & Data Visualization |
+| **Practical** | Practical Report 1 (PR 1) |
+| **Tool Used** | Microsoft Power BI Desktop |
+| **Dataset** | Sample Superstore Sales Dataset |
+| **Dataset Size** | Approximately 9,994 records |
+| **Report Pages** | Home Page, Dashboard, Order Details |
+| **Organization** | Red & White Skill Education |
+| **Project Status** | Completed |
 
 ---
 
-## 🛠️ Step-by-Step Implementation
+## 🎯 1. Project Overview
 
-### 1. Data Connection & Power Query Transformations (Tasks 1–3)
-Before building visuals, the raw dataset was cleaned and shaped in **Power Query Editor** using **15 applied steps**:
-* **Connected & Promoted Headers:** Imported the Superstore dataset and set the first row as column headers.
-* **Renamed Columns:** Standardized column names for clarity (e.g., `Sub-Category` → `Sub Category`).
-* **Data Type Formatting:** Converted `Order Date` to Date, `Sales` & `Profit` & `Discount` to Decimal, and `Quantity` to Whole Number.
-* **Null Handling:** Checked key metric columns (`Sales`, `Profit`) and removed null/invalid entries.
-* **Segment Filtering:** Filtered `Segment` to retain only **Consumer** and **Corporate** orders (excluding *Home Office*).
-* **Column Splitting:** Split `Order ID` by the `-` delimiter (`Order ID.1`, `Order ID.2`) to isolate the region code and order number.
-* **Column Removal:** Dropped unnecessary columns (`Row ID`, `Country`, `Postal Code`) to keep the model clean and lightweight.
+Turning raw data into meaningful business insights!
 
-### 2. Dashboard Design & Visuals (Tasks 4–8)
-* **Page 1 — Superstore Sales & Profit Overview:**
-  * **4 Executive KPI Cards:** Top-row horizontal cards displaying **Total Sales (`1.50M`)**, **Total Profit (`178.57K`)**, **Average Discount (`0.16`)**, and **Total Quantity (`25K`)**.
-  * **Sum of Sales by Category:** Clustered horizontal bar chart styled in primary red (`#CC0000`), sorted descending with formatted data labels (`M`) and clean gridlines.
-  * **Sum of Profit by Region:** Clustered horizontal bar chart styled in charcoal (`#4A4A4A`) with a descriptive subtitle (*All Years · Consumer & Corporate Segments*) and formatted data labels (`K`).
-* **Page 2 — Order Details:**
-  * **Order Records Table:** Detailed tabular breakdown showing `Order ID.1`, `Order ID.2`, Date hierarchy (`Year`, `Quarter`, `Month`, `Day`), `Category`, `Sub Category`, `Customer Name`, `Sales`, `Profit`, and `Quantity` with summary totals.
+The **Superstore Sales & Profit Analysis** project is an interactive Business Intelligence report developed using Microsoft Power BI Desktop as part of Practical Report 1 (PR 1) at Red & White Skill Education.
 
-### 3. Interactivity, Filtering & Theme (Tasks 9–13)
-* **Slicers:** Added horizontal dropdown slicers for **Region** and **Category** at the top of Page 1.
-* **Filter Panel Configuration:**
-  * *Page-Level Filter:* Restricted `Ship Mode` to **Standard Class** and **Second Class**.
-  * *Visual-Level Filter:* Configured **Top 5 Sub-Categories by Sales** on the bar chart visual.
-* **Report Formatting & Theme:** Configured a `16:9` (`1280 × 720`) layout, applied a built-in Power BI theme (`Fluent / CopilotDefault`), enabled Snap-to-Grid alignment, and set `#F5F5F5` canvas backgrounds.
-* **Cross-Filtering (Edit Interactions):** Configured 3+ source visual interaction pairs so bar charts cross-filter one another without distorting top-level KPI cards, while the `Region` slicer dynamically filters all visuals.
+The project focuses on analyzing retail sales transactions to understand business performance through key performance indicators (KPIs), category-wise sales, regional profitability, and detailed order records.
+
+The main objective is to transform raw retail data into meaningful visual insights that help users explore sales trends, evaluate profitability, compare business performance, and make data-driven observations.
+
+### Key Business Objectives
+
+- Monitor overall sales, profit, quantity, and average discount.
+- Compare sales performance across product categories.
+- Evaluate profit contribution across different regions.
+- Explore detailed order-level information.
+- Build an interactive report with slicers and cross-filtering.
+- Present business insights through a clean and user-friendly dashboard.
 
 ---
 
-## 📸 Dashboard Screenshots
+## 🧰 2. Tools & Technologies
 
-### Page 1: Dashboard Overview
-<img width="1069" height="638" alt="Page 1 Overview" src="https://github.com/user-attachments/assets/c6e8033e-d630-4bac-992e-11827d3e3280" />
+| Tool / Technology | Purpose |
+|:---|:---|
+| **Power BI Desktop** | Dashboard development and visualization |
+| **Power Query Editor** | Data cleaning and transformation |
+| **Data Modeling** | Organizing the dataset and fields |
+| **DAX / Aggregations** | Calculating and displaying business metrics |
+| **Microsoft Excel / CSV** | Dataset handling |
 
-### Page 2: Order Details Table
-<img width="1138" height="650" alt="Page 2 Order Details" src="https://github.com/user-attachments/assets/4d404c93-d223-400e-a604-0872a7f098ab" />
+### Dataset Information
+
+| Attribute | Details |
+|:---|:---|
+| Dataset Name | Sample Superstore |
+| File Format | CSV |
+| Records | Approximately 9,994 |
+| Data Domain | Retail / Sales |
+| Main Metrics | Sales, Profit, Discount, Quantity |
+| Dimensions | Region, Category, Segment, Customer, Order Date |
+
+**Dataset Source:** [Kaggle – Sample Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
+
+### 🎨 Dashboard Colour Palette
+
+| Design Element | Colour | HEX Code |
+|:---|:---|:---|
+| Primary – Sales | Red | `#CC0000` |
+| Secondary – Profit & Typography | Charcoal | `#4A4A4A` |
+| Canvas Background | Light Gray | `#F5F5F5` |
 
 ---
 
-## 📂 Repository Structure
+## ⚙️ 3. Data Preparation & Transformation
+
+Before developing the dashboard, the dataset was prepared using **Power Query Editor**. A total of 15 applied transformation steps were used to clean, organize, and structure the data.
+
+### Data Cleaning Workflow
+
+| Step | Transformation | Description |
+|:---:|:---|:---|
+| 01 | Data Connection | Imported the Sample Superstore CSV dataset. |
+| 02 | Promote Headers | Converted the first row into column headers. |
+| 03 | Rename Columns | Standardized column names for better readability. |
+| 04 | Data Types | Assigned appropriate data types to date, numeric, and categorical columns. |
+| 05 | Null Handling | Checked Sales and Profit columns and removed null/invalid entries. |
+| 06 | Segment Filtering | Retained Consumer and Corporate segments, excluding Home Office. |
+| 07 | Column Splitting | Split Order ID using the hyphen delimiter. |
+| 08 | Column Removal | Removed unnecessary columns to keep the model clean. |
+
+**Additional preparation:** Order Date was converted to Date, Sales, Profit and Discount to Decimal, and Quantity to Whole Number.
+
+---
+
+## 📈 4. Dashboard Development & Visualizations
+
+The report is organized into three pages, each serving a different purpose.
+
+### 🏠 Page 1 – Home Page
+
+A dedicated landing page designed to introduce the project and provide easy navigation.
+
+**Key elements:**
+- Project title and introduction.
+- Dashboard navigation card.
+- Detailed Report navigation card.
+- Interactive Explore buttons for page navigation.
+
+### 📊 Page 2 – Sales & Profit Dashboard
+
+The main analytical page provides an overview of business performance through four KPI cards, slicers, and two visualizations.
+
+#### Executive KPI Summary
+
+| KPI | Description | Displayed Value |
+|:---|:---|---:|
+| Total Sales | Overall sales revenue | **1.50M** |
+| Total Profit | Overall business profit | **178.57K** |
+| Average Discount | Average discount offered | **0.16** |
+| Total Quantity | Total quantity of products sold | **25K** |
+
+#### Visual Analysis
+
+| Visualization | Chart Type | Business Purpose |
+|:---|:---|:---|
+| Sales by Category | Clustered Bar Chart | Compares sales across Furniture, Office Supplies, and Technology. |
+| Profit by Region | Clustered Bar Chart | Evaluates profitability across different geographical regions. |
+
+**Dashboard Features:**
+- Four executive KPI cards.
+- Region and Category dropdown slicers.
+- Top 5 Sub-Categories by Sales filter.
+- Page-level Ship Mode filtering.
+- Interactive chart cross-filtering.
+- Data labels and formatted metric values.
+
+### 📋 Page 3 – Order Details
+
+A detailed tabular view designed to explore individual order records and supporting business information.
+
+**Fields included:**
+- Order ID.1
+- Order ID.2
+- Order Date hierarchy (Year, Quarter, Month, Day)
+- Category
+- Sub Category
+- Customer Name
+- Sales
+- Profit
+- Quantity
+
+The table also includes summary totals to support detailed data exploration.
+
+---
+
+## 🔄 5. Interactivity & Report Features
+
+The dashboard includes interactive features to make business analysis more flexible and user-friendly.
+
+| Feature | Implementation |
+|:---|:---|
+| Region Slicer | Filters report visuals based on selected regions. |
+| Category Slicer | Allows category-wise analysis. |
+| Page-Level Filter | Ship Mode restricted to Standard Class and Second Class. |
+| Visual-Level Filter | Displays Top 5 Sub-Categories by Sales. |
+| Cross-Filtering | Configured 3+ source visual interaction pairs. |
+| KPI Interaction | Prevented chart selections from distorting top-level KPI cards. |
+| Page Navigation | Explore buttons connect the Home Page to the report pages. |
+| Report Layout | 16:9 aspect ratio (1280 × 720). |
+
+**Report Theme & Alignment:** Applied the Fluent / CopilotDefault built-in Power BI theme, enabled Snap-to-Grid alignment, and configured the canvas background.
+
+---
+
+## 🖼️ 6. Project Screenshots & Preview
+
+### Home Page
+The landing page provides an organized introduction and navigation to the analytical sections.
+
+<img width="1028" height="577" alt="image" src="https://github.com/user-attachments/assets/c6ec3d58-9452-4328-90f7-ea4c975a5db5" />
+
+### Dashboard Overview
+The main dashboard presents executive KPIs, category-wise sales, and regional profit performance.
+
+<img width="1079" height="642" alt="image" src="https://github.com/user-attachments/assets/5a97279b-1a31-4c9d-aae2-d877adb1347c" />
+
+### Order Details
+Detailed order-level records for deeper exploration.
+
+<img width="100%" src="https://github.com/user-attachments/assets/4d404c93-d223-400e-a604-0872a7f098ab" alt="Order Details Report"/>
+
+### Mobile Layout
+The report was also arranged in Power BI's mobile layout for a mobile-friendly viewing experience.
+
+<p align="center">
+  <img width="30%" src="https://github.com/user-attachments/assets/9e8bed2a-97b3-48ff-942e-6592f5348e4b" alt="Mobile Dashboard 1"/>
+  <img width="30%" src="https://github.com/user-attachments/assets/98595cfe-136d-46a3-b081-8e80984c7c12" alt="Mobile Dashboard 2"/>
+  <img width="30%" src="https://github.com/user-attachments/assets/eb414855-ec87-4e51-a8de-d5f3943d764c" alt="Mobile Dashboard 3"/>
+</p>
+
+### Data Model View
+
+<img width="70%" src="https://github.com/user-attachments/assets/8c0d2d92-47ef-4aa7-9290-f6533cbcb162" alt="Power BI Data Model"/>
+
+### Dataset View
+
+<img width="45%" src="https://github.com/user-attachments/assets/62c51847-16c7-4490-9f1c-1255c214562f" alt="Power BI Dataset View"/>
+
+---
+
+## 📂 7. Repository Structure
+
 ```text
-├── superstore.pbix                  # Completed Power BI Desktop report file
+Superstore-Sales-Profit-Analysis/
+│
+├── superstore.pbix
+│
 ├── dataset/
-│   └── SampleSuperstore.csv         # Raw dataset used for analysis
+│   └── SampleSuperstore.csv
+│
 ├── theme/
-│   └── custom_theme.json            # Theme configuration file (if exported)
+│   └── custom_theme.json
+│
 ├── screenshots/
-│   ├── page1_overview.png           # Screenshot of Page 1 Dashboard
-│   └── page2_order_details.png      # Screenshot of Page 2 Order Records
-└── README.md                        # Project documentation
+│   ├── home_page.png
+│   ├── dashboard_overview.png
+│   ├── order_details.png
+│   └── mobile_layout.png
+│
+└── README.md
 ```
 
 ---
 
-## 🚀 How to Run This Project
-1. Download or clone this repository.
-2. Open `superstore.pbix` in **Microsoft Power BI Desktop**.
-3. Use the **Region** and **Category** slicers or click directly on any chart bar to interactively explore Sales and Profit metrics.
+## 🚀 8. How to Run the Project
+
+Follow these steps to explore the Power BI report:
+
+1. Clone or download this repository.
+2. Locate the `superstore.pbix` file.
+3. Open it using Microsoft Power BI Desktop.
+4. If prompted, verify the dataset source and refresh the data.
+5. Navigate through the Home Page, Dashboard, and Order Details.
+6. Use the Region and Category slicers to explore the data.
+7. Select chart bars to observe interactive filtering across visuals.
+
+---
+
+## 🎓 9. Learning Outcomes
+
+Working on this project provided practical exposure to:
+
+- Importing and preparing real-world-style retail datasets.
+- Data cleaning and transformation using Power Query.
+- Understanding KPIs and business performance metrics.
+- Creating interactive charts and dashboard layouts.
+- Applying filters, slicers, and cross-filtering.
+- Organizing report pages for better user experience.
+- Presenting analytical information through data visualization.
+
+---
+
+## 💡 Project Reflection
+
+This project was an opportunity to apply classroom learning to a practical Business Intelligence task.
+
+Beyond creating charts, the focus was on understanding the dataset, preparing information for analysis, selecting meaningful KPIs, and presenting the results in a structured and interactive format.
+
+**The goal was not just to visualize data, but to make business information easier to understand and explore.**
+
+---
+
+<p align="center">
+  <b>Superstore Sales & Profit Analysis</b><br/>
+  Built with Microsoft Power BI Desktop<br/>
+  <i>Learning • Analyzing • Visualizing</i>
+</p>
