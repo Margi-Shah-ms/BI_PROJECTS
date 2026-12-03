@@ -2,16 +2,15 @@
 ### Interactive Business Intelligence Dashboard | Power BI | Practical Report 1
 
 <p align="center">
-  <img src="https://img.shields.io/badge/POWER%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/POWER%20BI-Sales%20Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/DATASET-Sample%20Superstore-CC0000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DOMAIN-Retail%20Analytics-0078D4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/STATUS-Completed-238636?style=for-the-badge" />
 </p>
-
 ---
 ## 🎥 Video Walkthrough
-* **Video Demonstration (Face + Screen):*
-  https://drive.google.com/file/d/1maUgPJ9l3MWhfk2HFLg9JSfNwjP3XE6g/view?usp=sharing
-
+* **Video Demonstration (Face + Screen):* https://drive.google.com/file/d/1Nw4kmMiJg6sC9lw3Lw-pIoGJYnqUa-j1/view?usp=sharing
+ 
 ---
 
 ## 📌 Project at a Glance
@@ -182,33 +181,34 @@ The dashboard includes interactive features to make business analysis more flexi
 | Report Layout | 16:9 aspect ratio (1280 × 720). |
 
 **Report Theme & Alignment:** Applied the Fluent / CopilotDefault built-in Power BI theme, enabled Snap-to-Grid alignment, and configured the canvas background.
-
 ---
 
-## 🖼️ 6. Project Screenshots & Preview
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=9BCBC5&height=110&section=header&text=Output%20Screenshots&fontSize=26&fontColor=243B3B&animation=fadeIn&fontAlignY=38" width="100%" />
+</p>
 ### Home Page
 The landing page provides an organized introduction and navigation to the analytical sections.
 
-<img width="1028" height="577" alt="image" src="https://github.com/user-attachments/assets/c6ec3d58-9452-4328-90f7-ea4c975a5db5" />
+<img width="1147" height="644" alt="image" src="https://github.com/user-attachments/assets/8ad21c33-98a5-4ee1-880a-d93fe0b4bfd2" />
 
 ### Dashboard Overview
 The main dashboard presents executive KPIs, category-wise sales, and regional profit performance.
 
-<img width="1079" height="642" alt="image" src="https://github.com/user-attachments/assets/5a97279b-1a31-4c9d-aae2-d877adb1347c" />
+<img width="1150" height="642" alt="image" src="https://github.com/user-attachments/assets/9ec2bd32-7654-4f4f-bab5-55523d82c642" />
 
 ### Order Details
 Detailed order-level records for deeper exploration.
 
-<img width="100%" src="https://github.com/user-attachments/assets/4d404c93-d223-400e-a604-0872a7f098ab" alt="Order Details Report"/>
+<img width="1149" height="644" alt="image" src="https://github.com/user-attachments/assets/025a4c91-b4bf-47ac-929d-2f7b60286472" />
 
 ### Mobile Layout
 The report was also arranged in Power BI's mobile layout for a mobile-friendly viewing experience.
 
 <p align="center">
-  <img width="30%" src="https://github.com/user-attachments/assets/9e8bed2a-97b3-48ff-942e-6592f5348e4b" alt="Mobile Dashboard 1"/>
-  <img width="30%" src="https://github.com/user-attachments/assets/98595cfe-136d-46a3-b081-8e80984c7c12" alt="Mobile Dashboard 2"/>
-  <img width="30%" src="https://github.com/user-attachments/assets/eb414855-ec87-4e51-a8de-d5f3943d764c" alt="Mobile Dashboard 3"/>
+  <img width="365" height="640" alt="image" src="https://github.com/user-attachments/assets/9d17ebb4-203a-46e3-828d-7e34c6138845" />
+  <img width="377" height="652" alt="image" src="https://github.com/user-attachments/assets/420e88a8-1972-44ad-b91c-53a0ce9852f6" />
+  <img width="382" height="643" alt="image" src="https://github.com/user-attachments/assets/5fcece88-b2ce-414c-814f-bcceadaf224d" />
+
 </p>
 
 ### Data Model View
