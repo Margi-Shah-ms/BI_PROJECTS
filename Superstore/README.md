@@ -8,8 +8,10 @@
   <img src="https://img.shields.io/badge/STATUS-Completed-238636?style=for-the-badge" />
 </p>
 ---
-## 🎥 Video Walkthrough
-* **Video Demonstration (Face + Screen):* https://drive.google.com/file/d/1Nw4kmMiJg6sC9lw3Lw-pIoGJYnqUa-j1/view?usp=sharing
+
+## 🎥 Project Walkthrough & Demo
+- **Full Dashboard Presentation (Screen + Commentary):** 
+ https://drive.google.com/file/d/1Nw4kmMiJg6sC9lw3Lw-pIoGJYnqUa-j1/view?usp=sharing
  
 ---
 
@@ -186,6 +188,7 @@ The dashboard includes interactive features to make business analysis more flexi
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=9BCBC5&height=110&section=header&text=Output%20Screenshots&fontSize=26&fontColor=243B3B&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
+
 ### Home Page
 The landing page provides an organized introduction and navigation to the analytical sections.
 
