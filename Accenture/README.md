@@ -1,4 +1,4 @@
-<img width="1273" height="692" alt="image" src="https://github.com/user-attachments/assets/290119ff-ec43-4e06-a203-fbb852a23ca2" /># 👥 Accenture | Human Resources Analytics Dashboard
+👥 Accenture | Human Resources Analytics Dashboard
 
 <p align="left">
   <img src="https://img.shields.io/badge/POWER%20BI-DASHBOARD-555555?style=for-the-badge&logo=powerbi&logoColor=white" />
@@ -91,7 +91,7 @@ The dashboard transforms HR data into meaningful business insights through dynam
 - Analyze the relationship between salary and attrition.
 - Explore workforce distribution geographically.
 
-<img width="1273" height="692" alt="image" src="https://github.com/user-attachments/assets/85740a17-3b99-4d62-a4be-0e7925cd6541" />
+<img width="1273" height="692" alt="image" src="https://github.com/user-attachments/assets/290119ff-ec43-4e06-a203-fbb852a23ca2" /># 
 
 ## model view: 
 <img width="1266" height="718" alt="image" src="https://github.com/user-attachments/assets/4a1c73bf-5ac9-4252-8050-b0b873ff9fbb" />
