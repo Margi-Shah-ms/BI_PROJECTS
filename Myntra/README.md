@@ -41,6 +41,11 @@ The project focuses on transforming raw data into meaningful insights through in
 
 <img width="1205" height="681" alt="image" src="https://github.com/user-attachments/assets/5dc1f0ff-dd5b-4879-9db7-05c929292689" />
 
+### model view
+
+<img width="926" height="563" alt="image" src="https://github.com/user-attachments/assets/034b4fb5-63b0-465a-a592-172dff6b3745" />
+
+
 ## ✨ Key Features
 
 - 📌 Interactive dashboard navigation.
