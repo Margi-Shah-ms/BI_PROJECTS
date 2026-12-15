@@ -1,12 +1,12 @@
 # 🏦 HDFC Bank | Business Intelligence Dashboard
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/POWER%20BI-DASHBOARD-555555?style=for-the-badge&logo=powerbi&logoColor=white](https://img.shields.io/badge/POWER%20BI-DASHBOARD-555555?style=for-the-badge\&logo=powerbi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PROJECT-HDFC%20BANK-CC0000?style=for-the-badge](https://img.shields.io/badge/PROJECT-HDFC%20BANK-CC0000?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/DATASET-BANKING%20ANALYTICS-4169E1?style=for-the-badge](https://img.shields.io/badge/DATASET-BANKING%20ANALYTICS-4169E1?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/DOMAIN-BANKING%20%26%20FINANCE-1686D9?style=for-the-badge](https://img.shields.io/badge/DOMAIN-BANKING%20%26%20FINANCE-1686D9?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-218838?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-218838?style=for-the-badge)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/POWER%20BI-DASHBOARD-555555?style=for-the-badge&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PROJECT-HDFC%20BANK-CC0000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DATASET-BANKING%20ANALYTICS-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DOMAIN-BANKING%20%26%20FINANCE-1686D9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-218838?style=for-the-badge" />
+</p>
 
 ---
 
