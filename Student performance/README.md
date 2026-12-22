@@ -2,8 +2,6 @@
 
 A Power BI report designed to analyze student performance metrics, academic trends, and key factors influencing student outcomes.
 
-## video link: 
-
 ## Overview
 
 This repository contains the Power BI (`.pbix`) report built to provide an interactive, easy-to-navigate dashboard for educators, administrators, and analysts. It transforms raw student data into actionable insights through Power Query data cleaning, DAX modeling, KPIs, and interactive visualizations.
