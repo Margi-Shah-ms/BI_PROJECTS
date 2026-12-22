@@ -22,15 +22,15 @@ The dashboard highlights essential academic metrics at a glance:
 * **Average Score / Overall Performance** — Mean score across subjects/assessments.
 * **Pass Percentage / Success Rate** — Proportion of students meeting the passing criteria.
 * **Top Performers / Highest Score** — Benchmark for peak student achievement.
-* **Attendance / Subject-wise Averages** *(update as per your dataset)*
+* **Attendance / Subject-wise Averages** 
 
 ### 3. Charts & Visualizations
 Interactive visuals were designed to uncover trends and comparisons:
 * **Bar & Column Charts:** Compare student scores across subjects, classes, or categories.
 * **Donut / Pie Charts:** Show distribution of grades, pass/fail ratios, or demographic breakdowns.
-* **Line / Area Charts:** Track performance trends over time or across terms/semesters *(if applicable)*.
+* **Line / Area Charts:** Track performance trends over time or across terms/semesters .
 * **KPI Cards:** Display headline summary metrics clearly at the top of the report.
-* **Slicers & Filters:** Enable dynamic filtering by subject, grade, gender, class, or status for deeper exploration.
+* **Slicers & Filters:** Enable dynamic filtering by subject, grade, class for deeper exploration.
 
 ## Screenshots / Output: 
 ### home page
@@ -83,9 +83,6 @@ Interactive visuals were designed to uncover trends and comparisons:
 3. If prompted, update the data source path/credentials under **Transform data → Data source settings**.
 4. Click **Refresh** to load the latest dataset.
 
-## Screenshots (TODO)
-
-Add screenshots of your dashboard pages here to showcase the visuals in the repository preview.
 
 ## Contributing
 
