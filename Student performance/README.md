@@ -1,49 +1,109 @@
-# Student Performance Analysis Dashboard
+<div align="center">
 
-A Power BI report designed to analyze student performance metrics, academic trends, and key factors influencing student outcomes.
+# 📊 Student Performance Analysis Dashboard
 
-## Overview
+### An End-to-End Business Intelligence & Data Visualization Project in Power BI
 
-This repository contains the Power BI (`.pbix`) report built to provide an interactive, easy-to-navigate dashboard for educators, administrators, and analysts. It transforms raw student data into actionable insights through Power Query data cleaning, DAX modeling, KPIs, and interactive visualizations.
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Power Query" />
+  <img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="DAX" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-4B8BBE?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Data Analytics" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Status" />
+</p>
 
-## What I Have Done
+<p align="center">
+  <img src="https://img.shields.io/badge/Pages-4%20Interactive%20Dashboards-blue?style=flat-square" alt="Pages" />
+  <img src="https://img.shields.io/badge/Students%20Analyzed-1%2C000-orange?style=flat-square" alt="Students Analyzed" />
+  <img src="https://img.shields.io/badge/Theme-Fluent2--CY26SU12-lightgrey?style=flat-square" alt="Theme" />
+  <img src="https://img.shields.io/badge/License-Educational-green?style=flat-square" alt="License" />
+</p>
 
-### 1. Data Transformation & Cleaning (Power Query)
-Before building the dashboard, the raw dataset was thoroughly cleaned and transformed using **Power Query Editor**:
-* **Handled Missing & Null Values:** Removed or imputed missing/blank records to ensure accurate calculations.
-* **Removed Duplicates:** Eliminated duplicate student entries to maintain data integrity.
-* **Data Type Formatting:** Standardized data types for numerical scores, percentages, dates, and categorical fields (e.g., Text, Whole Number, Decimal).
-* **Renamed Columns & Standardized Values:** Gave clear, consistent names to columns and trimmed extra spaces or inconsistent casing.
-* **Created Calculated / Conditional Columns:** Added helper columns (such as Pass/Fail status, Grade bands, or Score categories) to support easier slicing and grouping.
+</div>
 
-### 2. Key Performance Indicators (KPIs)
-The dashboard highlights essential academic metrics at a glance:
-* **Total Students** — Overall count of students analyzed.
-* **Average Score / Overall Performance** — Mean score across subjects/assessments.
-* **Pass Percentage / Success Rate** — Proportion of students meeting the passing criteria.
-* **Top Performers / Highest Score** — Benchmark for peak student achievement.
-* **Attendance / Subject-wise Averages** 
+---
 
-### 3. Charts & Visualizations
-Interactive visuals were designed to uncover trends and comparisons:
-* **Bar & Column Charts:** Compare student scores across subjects, classes, or categories.
-* **Donut / Pie Charts:** Show distribution of grades, pass/fail ratios, or demographic breakdowns.
-* **Line / Area Charts:** Track performance trends over time or across terms/semesters .
-* **KPI Cards:** Display headline summary metrics clearly at the top of the report.
-* **Slicers & Filters:** Enable dynamic filtering by subject, grade, class for deeper exploration.
+## 📌 Project Overview
+
+The **Student Performance Analysis Dashboard** is an interactive **Power BI (`.pbix`)** business intelligence solution built to help educators, school administrators, and analysts transform raw academic data into clear, actionable insights. 
+
+Rather than looking at disconnected spreadsheets, this multi-page report brings **academic scores**, **attendance records**, and **student behavior logs** together in one place—complete with guided navigation, dynamic cross-filtering, custom hover tooltips, drill-through views, and bookmarks.
+
+---
+
+## 🎯 Business Objectives
+
+- **Track Academic Performance:** Monitor overall average scores, subject-wise strengths/weaknesses, and grade distributions across Classes 1–12.
+- **Monitor Attendance Patterns:** Identify absentee trends by class, section, and month to spot disengagement early.
+- **Analyze Student Behavior:** Categorize and track positive and negative behavioral incidents across terms.
+- **Enable Self-Service Analytics:** Provide intuitive slicers and drill-through capabilities so non-technical users can explore individual student records effortlessly.
+
+---
+
+## 🛠️ Tech Stack & Tools Used
+
+| Tool / Technology | Purpose in Project |
+| :--- | :--- |
+| **Power BI Desktop** | Core BI tool for data modeling, interactive visuals, and report layout |
+| **Power Query Editor** | ETL pipeline for data cleaning, type standardization, and transformations |
+| **DAX (Data Analysis Expressions)** | Calculated columns, dynamic KPIs, and aggregation measures |
+| **UI / UX Assets** | Styled using the `Fluent2-CY26SU12` base theme with custom icons & navigation buttons |
+
+---
+
+## 🚀 What We Have Done (End-to-End Workflow)
+
+### 1. Data Cleaning & Transformation (Power Query)
+Before building any visuals, the raw datasets were thoroughly cleaned and prepared:
+- **Handled Missing & Null Values:** Removed or imputed blank records to prevent skewed averages and broken visuals.
+- **Removed Duplicates:** Eliminated duplicate entries to maintain accurate student counts and data integrity.
+- **Standardized Data Types:** Enforced correct data types for scores, percentages, dates, IDs, and text fields.
+- **Column Normalization:** Renamed columns consistently, trimmed extra whitespace, and standardized text casing.
+- **Conditional & Helper Columns:** Created categorical groupings (such as Performance Categories: `Low`, `Medium`, `High`) and date hierarchies (`Year > Quarter > Month > Day`) for multi-level slicing.
+
+### 2. Data Modeling & KPIs (DAX)
+- Connected academic, attendance, and behavior data seamlessly to enable cross-page filtering.
+- Engineered headline **KPI Cards** across every page so key metrics are visible at a glance:
+  - **Academic Metrics:** `Average Score` (`49.89`), `% Score` (`0.50`), and `Total Students` (`1,000`).
+  - **Attendance Metrics:** `Attendance %`, `Total Present Students`, and `Absent Count` (`10K`).
+  - **Behavior Metrics:** `Total Behavior Records` (`7K`), `Students with Behavior Records` (`1K`), and `Distinct Behavior Types` (`5`).
+
+### 3. Multi-Page Dashboard Design & Visualizations
+- **Home Page (`Academic & Behavioral Insights`):** Clean landing page featuring custom navigation cards (`Explore`) routing users straight to each analytical view.
+- **Page 1 — Students Performance Analysis:**
+  - *Performance by Term* line chart to track progress across terms.
+  - *Average Score by Class* (Classes 1–12) and *Average Score by Subject* (`Math`, `Science`, `English`, `History`, `Geography`) column charts.
+  - *Student Performance* donut chart displaying the `Low` / `Medium` / `High` split (`29.904K` records).
+  - *Student Performance Table* with conditional directional arrow icons (⬆️ High, ➡️ Medium, ⬇️ Low).
+- **Page 2 — Students Attendance Insights:**
+  - *Absent Student by Class* bar chart highlighting classes with the highest absenteeism.
+  - *Present vs. Absent* donut visual showing overall attendance ratio.
+  - *Total Absent Records by Date* trend line with interactive drill-down (`Year > Quarter > Month > Day`).
+  - *Student Attendance Overview Table* with student-level monthly breakdowns.
+- **Page 3 — Students Behavior Insights:**
+  - *Behavior Count by Type* horizontal bar chart and donut chart covering 5 categories: `Disruptive`, `Late`, `Helpful`, `Participative`, and `Absent without notice`.
+  - *Total Behavior Records by Class* column chart and time-hierarchy drill-down line chart.
+
+### 4. Interactive Features & UX Polish
+- **Global Slicers:** Filter dashboards dynamically by `Class`, `Section`, `Subject`, and `Term`.
+- **Custom Report Tooltips:** Hover over data points to view rich contextual summaries without cluttering the main canvas.
+- **Drill-Through Pages:** Jump directly from high-level charts into granular, individual student records.
+- **Bookmarks & Navigation:** Saved view states and Home/Back buttons for smooth presentation storytelling.
+
+---
 
 ## Screenshots / Output: 
 ### home page
-<img width="739" height="414" alt="image" src="https://github.com/user-attachments/assets/f332bc51-a40d-410e-968a-d31b500a531e" />
+<img width="1197" height="683" alt="image" src="https://github.com/user-attachments/assets/13c259e9-685f-49ce-9322-6f2595246a55" />
 
 ### Performance Analysis
-<img width="745" height="427" alt="image" src="https://github.com/user-attachments/assets/c7f633d6-248c-4d42-ae19-0b5fe9df37bf" />
+<img width="1201" height="680" alt="image" src="https://github.com/user-attachments/assets/161f8eca-6ff5-4441-a3c1-84fae0d967b1" />
 
 ### Attendance Insights
-<img width="734" height="430" alt="image" src="https://github.com/user-attachments/assets/1b1024a4-c858-4e9a-8284-37eeae1408e4" />
+<img width="1199" height="676" alt="image" src="https://github.com/user-attachments/assets/f5b07a6a-91c6-4683-8d6a-6c5039cc7614" />
 
 ### Behavior Insights
-<img width="733" height="416" alt="image" src="https://github.com/user-attachments/assets/2d596797-34b8-4c29-b53b-b4131c93e26e" />
+<img width="1198" height="679" alt="image" src="https://github.com/user-attachments/assets/435dcdc6-555b-4014-a7f6-8fba6f7414d7" />
 
 ### tooltip: 
 <img width="774" height="502" alt="image" src="https://github.com/user-attachments/assets/374452e3-5205-4c10-807f-749e9a112ca8" />
@@ -65,9 +125,8 @@ Interactive visuals were designed to uncover trends and comparisons:
 ```text
 .
 ├── README.md
-├── student_performance.pbix       # Power BI report file
-└── docs/
-    └── screenshots/               # Add dashboard preview images here
+├── student_performance.pbix     
+
 ```
 
 ## Getting Started
@@ -82,12 +141,3 @@ Interactive visuals were designed to uncover trends and comparisons:
 2. Open the `.pbix` file in **Power BI Desktop**.
 3. If prompted, update the data source path/credentials under **Transform data → Data source settings**.
 4. Click **Refresh** to load the latest dataset.
-
-
-## Contributing
-
-Contributions, suggestions, and improvements are welcome! Feel free to open an issue or submit a pull request.
-
-## License
-
-This project is open for educational and analytical use.
