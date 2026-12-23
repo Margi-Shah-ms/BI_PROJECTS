@@ -105,6 +105,9 @@ Before building any visuals, the raw datasets were thoroughly cleaned and prepar
 ### Behavior Insights
 <img width="1198" height="679" alt="image" src="https://github.com/user-attachments/assets/435dcdc6-555b-4014-a7f6-8fba6f7414d7" />
 
+### model view
+
+
 ### tooltip: 
 <img width="774" height="502" alt="image" src="https://github.com/user-attachments/assets/374452e3-5205-4c10-807f-749e9a112ca8" />
 
